@@ -1,1 +1,11 @@
-Welcome to the nyuad-spammer wiki!
+# Welcome to the nyuad-spammer wiki!
+# Milestones
+- [ ] Student Portal Scrapper
+- [ ] Facebook Scrapper
+- [ ] Automate Scrappers and incorporate into server
+- [ ] Design Database
+- [ ] Create Database and incorporate into server
+- [ ] FB Chatbot
+- [ ] FB Chatbot that retrieves data from server database
+- [ ] Add interactivity to chatbot
+- [ ] Awaken Skynet
