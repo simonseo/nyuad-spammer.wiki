@@ -1,1 +1,1 @@
-Welcome to the android-pikavolley wiki!
+Welcome to the nyuad-spammer wiki!
