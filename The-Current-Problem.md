@@ -6,9 +6,9 @@ The NYUAD Student Life facebook account is not only used by Student Government a
 <kbd>
 <img src="https://github.com/simonseo/android-pikavolley/blob/master/images/Screen%20Shot%202018-03-27%20at%2010.07.45%20PM.png" alt="alt text" width="600" height="300">
 </kbd>
-<br/>
+<br/><br/>
 
-But it is also used by various campus Student Interest Groups and community members to advertise ongoing events:<br/><br/>
+But it is also used by various campus Student Interest Groups and community members to advertise ongoing events:<br/>
 
 <kbd>
 <img src="https://github.com/simonseo/android-pikavolley/blob/master/images/Screen%20Shot%202018-03-27%20at%2010.08.21%20PM.png" alt="alt text" width="600" height="360">
@@ -16,8 +16,7 @@ But it is also used by various campus Student Interest Groups and community memb
 
 
 ### Student Portal
-
-Similarly to the NYUAD Student Life Facebook Group, the Student Portal is the official means by which various departments communicate to the student body:<br/>
+Similarly to the NYUAD Student Life Facebook Group, the Student Portal is the official means by which various departments communicate to the student body:<br/><br/>
 <kbd>
 <img src="https://github.com/simonseo/android-pikavolley/blob/master/images/Screen%20Shot%202018-03-27%20at%2010.04.10%20PM.png" alt="alt text" width="600" height="650">
 </kbd>
