@@ -11,4 +11,5 @@ We will probably need to use [HOTP/TOTP](https://duo.com/product/trusted-users/t
 
 The following repository shows an example of automated login via Duo. (There's a fork of the repo on Simon's profile) [This script](https://github.com/revalo/rfp-bot/blob/master/rfp_service.py) provides a function that uses Selenium webdriver to log in to a private page on a school website. After inputting username and password, it uses a [Duo](https://github.com/revalo/rfp-bot/blob/master/duo.py)
 * This repo requires [pyotp](https://pyotp.readthedocs.io/en/latest/#quick-overview-of-using-one-time-passwords-on-your-phone) and [Selenium](http://selenium-python.readthedocs.io/)
-* This repo was written in Python2
+* This repo was written in Python2 and refers to outdated API of most of the libraries.
+* V2 of [Duo API](https://duo.com/docs/authapi) 
