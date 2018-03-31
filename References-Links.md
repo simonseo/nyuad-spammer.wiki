@@ -1,4 +1,4 @@
-[How to add a new device on NYU MFA](https://www.nyu.edu/life/information-technology/getting-started/netid-and-password/mfa.html) You need to go to start.nyu.edu in order to add new devices. Click add new device and click Tablet > Android. If you tell it that you have Duo mobile installed, it will give you a QR code. Open it to see your activation code. The URL will also tell you the hostname. It seems like ours is `https://api-e4c9863e.duosecurity.com`
+[How to add a new device on NYU MFA](https://www.nyu.edu/life/information-technology/getting-started/netid-and-password/mfa.html) You need to go to start.nyu.edu in order to add new devices. 
 
 Duo supports these 4 types of devices
 *  Mobile phone RECOMMENDED
@@ -8,6 +8,7 @@ Duo supports these 4 types of devices
 
 We will probably need to use [HOTP/TOTP](https://duo.com/product/trusted-users/two-factor-authentication/authentication-methods/totp). We need to create a script that takes a valid identity of one of us (ex. Simon) and generate OTPs every time we visit an NYU website.
 
+Click add new device and click Tablet > Android. If you tell it that you have Duo mobile installed, it will give you a QR code. Open it to see your activation code. The URL will also tell you the hostname. It seems like ours is `https://api-e4c9863e.duosecurity.com` Try opening `https://api-e4c9863e.duosecurity.com/auth/v2/ping` or replace the hostname with something from your browser. This is the only method we can access without a proper signature. See [here](https://duo.com/docs/authapi#authentication) to see how to create a proper signature.
 
 The following repository shows an example of automated login via Duo. (There's a fork of the repo on Simon's profile) [This script](https://github.com/revalo/rfp-bot/blob/master/rfp_service.py) provides a function that uses Selenium webdriver to log in to a private page on a school website. After inputting username and password, it uses a [Duo](https://github.com/revalo/rfp-bot/blob/master/duo.py)
 * This repo requires [pyotp](https://pyotp.readthedocs.io/en/latest/#quick-overview-of-using-one-time-passwords-on-your-phone) and [Selenium](http://selenium-python.readthedocs.io/)
