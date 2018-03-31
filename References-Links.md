@@ -1,4 +1,4 @@
-[How to add a new device on NYU MFA](https://www.nyu.edu/life/information-technology/getting-started/netid-and-password/mfa.html) You need to go to start.nyu.edu in order to add new devices
+[How to add a new device on NYU MFA](https://www.nyu.edu/life/information-technology/getting-started/netid-and-password/mfa.html) You need to go to start.nyu.edu in order to add new devices. Click add new device and click Tablet > Android. If you tell it that you have Duo mobile installed, it will give you a QR code. Open it to see your activation code. The URL will also tell you the hostname. It seems like ours is `https://api-e4c9863e.duosecurity.com`
 
 Duo supports these 4 types of devices
 *  Mobile phone RECOMMENDED
@@ -13,3 +13,4 @@ The following repository shows an example of automated login via Duo. (There's a
 * This repo requires [pyotp](https://pyotp.readthedocs.io/en/latest/#quick-overview-of-using-one-time-passwords-on-your-phone) and [Selenium](http://selenium-python.readthedocs.io/)
 * This repo was written in Python2 and refers to outdated API of most of the libraries.
 * V2 of [Duo API](https://duo.com/docs/authapi) 
+
