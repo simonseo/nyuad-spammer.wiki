@@ -1,5 +1,6 @@
 # Welcome to the nyuad-spammer wiki!
 # Milestones
+- [ ] Duo MFA Driver
 - [ ] Student Portal Scrapper
 - [ ] Facebook Scrapper
 - [ ] Automate Scrappers and incorporate into server
