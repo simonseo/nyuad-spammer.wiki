@@ -11,8 +11,7 @@
 ## Week 2 (Apr. 9)
 *  Duo MFA Driver
 *  Student Portal Scraper MVP
-*  Facebook Scraper MVP
-*  Automate Scrappers and incorporate into server
+*  Automate Scrapper and incorporate into server
 
 ## Week 3 (Apr. 16)
 * Work on UX
