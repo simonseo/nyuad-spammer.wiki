@@ -17,5 +17,5 @@ For our database, we plan to use the SQLite. SQLite is lightweight compared to o
 ## Backend
 Flasks has simplicity, flexibility and fine-grained control. As not all of the members of the group are familiar with backend, we chose to use flask, which is relatively easier to use, for this project to be a learning opportunity of the backend side of all members
 
-## Frontend (chatbot)
-
+## Frontend
+For our frontend, we will create a chatbot available in Facebook Messenger. We will use Dialogflow, a free chatbot platform owned by Google, to process speech patterns and filter out useful data to deploy information with the purpose of enhancing user experience. Here is a comparative table of several chatbot plaforms we looked at [https://chatbotsjournal.com/25-chatbot-platforms-a-comparative-table-aeefc932eaff](). 
