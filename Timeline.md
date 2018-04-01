@@ -21,6 +21,6 @@
 
 ## Week 5 (Apr. 30)
 * Debugging
-* enhance UX
+* Enhance UX
 
 ## Week 6 - Presentation (May. 1, 3)
