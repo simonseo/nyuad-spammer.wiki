@@ -1,5 +1,5 @@
 # Welcome to the nyuad-spammer wiki!
-# Milestones
+## Milestones
 - [ ] Duo MFA Driver
 - [ ] Student Portal Scrapper
 - [ ] Facebook Scrapper
@@ -10,3 +10,15 @@
 - [ ] FB Chatbot that retrieves data from server database
 - [ ] Add interactivity to chatbot
 - [ ] Awaken Skynet
+
+## Roles
+
+| Role          | Person        |
+| ------------- |:-------------|
+| MFA      | Simon, Jaehurn |
+| Student Portal Scraper      |  Jaehurn      |
+| Facebook Scraper | Arantza      |
+| Backend | Khaled, Simon, Jaehurn |
+| Database | Khaled, Simon |
+| Chatbot | Arantza |
+| Design | Jaehurn |
