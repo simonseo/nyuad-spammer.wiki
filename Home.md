@@ -1,5 +1,5 @@
 # Welcome to the nyuad-spammer wiki!
-
+![](https://github.com/simonseo/nyuad-spammer/blob/master/images/logo_v1.png)
 # Milestones
 - [ ] Duo MFA Driver
 - [ ] Student Portal Scrapper
