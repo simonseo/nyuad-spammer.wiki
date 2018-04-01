@@ -43,7 +43,6 @@ Our goal is to create a Facebook Messenger Chatbot that will allow students to g
 |:-------------:|:-------------|
 | MFA      | Simon, Jaehurn |
 | Student Portal Scraper      |  Jaehurn      |
-| Facebook Scraper | Arantza      |
 | Backend | Khaled, Simon, Jaehurn |
 | Database | Khaled, Simon |
 | Chatbot | Arantza |
@@ -51,7 +50,7 @@ Our goal is to create a Facebook Messenger Chatbot that will allow students to g
 
 | Person          | Roles        |
 |:-------------:|:-------------|
-| Arantza | Facebook Scraper, Chatbot |
+| Arantza | Chatbot |
 | Jaehurn | MFA, Student Portal Scraper, Backend, Design |
 | Khaled | Backend, Database |
 | Simon | MFA, Backend, Database |
