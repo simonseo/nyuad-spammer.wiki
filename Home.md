@@ -14,7 +14,7 @@
 ## Roles
 
 | Role          | Person        |
-| ------------- |:-------------|
+|:-------------:|:-------------|
 | MFA      | Simon, Jaehurn |
 | Student Portal Scraper      |  Jaehurn      |
 | Facebook Scraper | Arantza      |
@@ -22,3 +22,10 @@
 | Database | Khaled, Simon |
 | Chatbot | Arantza |
 | Design | Jaehurn |
+
+| Person          | Roles        |
+|:-------------:|:-------------|
+| Arantza | Facebook Scraper, Chatbot |
+| Jaehurn | MFA, Student Portal Scraper, Backend, Design |
+| Khaled | Backend, Database |
+| Simon | MFA, Backend, Database |
