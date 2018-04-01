@@ -8,9 +8,6 @@ We have two different sources to read our data from, each of which requires a sc
 ### Student Portal Scraper
 For the student portal scraper, we are using [https://github.com/revalo/rfp-bot]() as a starter code to create a scraper for a page that requires authentication.
 
-### Facebook Scraper
-For the facebook scraper, we need to build a scraper that interacts with the facebook graph API. We are looking at [https://lorenstewart.me/2017/03/12/using-node-js-to-interact-with-facebooks-graph-api/]() for now, to get started.
-
 ## Database
 For our database, we plan to use the SQLite. SQLite is lightweight compared to other options (such as MySQL, PostgreSQL, etc), and does not require installation. The downside of SQLite is that the database is limited to a relatively small size (approximately 2 GB), which we believe should not be a bottleneck for our specific project.
 
