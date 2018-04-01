@@ -1,6 +1,9 @@
 # Technology Stack
 As this project involves several layers of applications, it is essential for our team to be clear of which technology/tools we use.
 This document serves as a summary of the different technology/tools that we use for our project.
+Below is a diagram of our application.
+
+![](https://www.lucidchart.com/publicSegments/view/ff556842-6267-48e1-8fc1-de067bdb225b/image.jpeg)
 
 ## Student Portal Scraper
 For the student portal scraper, we are using [https://github.com/revalo/rfp-bot]() as a starter code to create a scraper for a page that requires authentication.
