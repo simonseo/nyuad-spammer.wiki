@@ -16,3 +16,6 @@ The following repository shows an example of automated login via Duo. (There's a
 * This repo was written in Python2 and refers to outdated API of most of the libraries.
 
 In the `[duo.py](https://github.com/revalo/rfp-bot/blob/master/rfp_service.py#L30)` file, creating passcodes require `duo_secret` and `duo_count`. `DUO_SECRET` is imported in the main via `secret.py`. I do not know how to get a duo secret and there are other things like `keys.json` of which the content and structure is unclear.
+
+JSON to announcements
+`https://students.nyuad.nyu.edu/apps/announcements/index?query=&topics=&active=1&skip=0&_=1522570007928`
