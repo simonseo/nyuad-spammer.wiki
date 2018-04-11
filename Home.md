@@ -26,12 +26,12 @@ Our goal is to create a Facebook Messenger Chatbot that will allow students to g
 
 
 ## Milestones
-- [ ] Duo MFA Driver
-- [ ] Student Portal Scrapper
+- [X] Duo MFA Driver
+- [X] Student Portal Scrapper
 - [ ] Automate Scrapper and incorporate into server
-- [ ] Design Database
+- [X] Design Database
 - [ ] Create Database and incorporate into server
-- [ ] FB Chatbot
+- [X] FB Chatbot
 - [ ] FB Chatbot that retrieves data from server database
 - [ ] Add interactivity to chatbot
 - [ ] Awaken Skynet
@@ -41,7 +41,7 @@ Our goal is to create a Facebook Messenger Chatbot that will allow students to g
 | Role          | Person        |
 |:-------------:|:-------------|
 | MFA      | Simon, Jaehurn |
-| Student Portal Scraper      |  Jaehurn      |
+| Student Portal Scraper      |  Jaehurn, Simon      |
 | Backend | Khaled, Simon, Jaehurn |
 | Database | Khaled, Simon |
 | Chatbot | Arantza |
