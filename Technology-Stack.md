@@ -3,8 +3,7 @@ As this project involves several layers of applications, it is essential for our
 This document serves as a summary of the different technology/tools that we use for our project.
 Below is a diagram of our application.
 
-![](https://www.lucidchart.com/documents/view/06bb7f97-8b1c-4a4b-92c7-88db37b612ab)
-![](https://www.lucidchart.com/documents/view/06bb7f97-8b1c-4a4b-92c7-88db37b612ab)
+![Image of diagram](https://www.lucidchart.com/publicSegments/view/2372433f-c1ab-4cf1-a6c4-bc8c97e0191e/image.jpeg)
 
 
 ## Student Portal Scraper
