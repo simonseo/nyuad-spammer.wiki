@@ -4,6 +4,8 @@ This document serves as a summary of the different technology/tools that we use 
 Below is a diagram of our application.
 
 ![](https://www.lucidchart.com/documents/view/06bb7f97-8b1c-4a4b-92c7-88db37b612ab)
+![](https://www.lucidchart.com/documents/view/06bb7f97-8b1c-4a4b-92c7-88db37b612ab)
+
 
 ## Student Portal Scraper
 For the student portal scraper, we are using [https://github.com/revalo/rfp-bot]() as a starter code to create a scraper for a page that requires authentication.
