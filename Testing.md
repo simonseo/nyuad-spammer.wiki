@@ -1,0 +1,2 @@
+# Overview
+Testing is important as with any software project, and we decided to use Circle CI(Continuous Integration). Circle CI has built-in automated testing and automated deployment, which would be an easy way to keep track that our software is running properly.
