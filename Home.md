@@ -32,9 +32,9 @@ Our goal is to create a Facebook Messenger Chatbot that will allow students to g
 - [X] Design Database
 - [x] Create Database and incorporate into server
 - [X] FB Chatbot
-- [ ] FB Chatbot that retrieves data from server database
+- [x] FB Chatbot that retrieves data from server database
 - [x] Add interactivity to chatbot
-- [ ] Awaken Skynet
+- [x] Awaken Skynet
 
 ## Roles
 
