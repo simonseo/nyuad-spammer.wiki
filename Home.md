@@ -28,12 +28,12 @@ Our goal is to create a Facebook Messenger Chatbot that will allow students to g
 ## Milestones
 - [X] Duo MFA Driver
 - [X] Student Portal Scrapper
-- [ ] Automate Scrapper and incorporate into server
+- [x] Automate Scrapper and incorporate into server
 - [X] Design Database
-- [ ] Create Database and incorporate into server
+- [x] Create Database and incorporate into server
 - [X] FB Chatbot
 - [ ] FB Chatbot that retrieves data from server database
-- [ ] Add interactivity to chatbot
+- [x] Add interactivity to chatbot
 - [ ] Awaken Skynet
 
 ## Roles
