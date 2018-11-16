@@ -3,6 +3,7 @@
 
 ## For the DB server and Duo authenticator
 1. Go into the directory and setup virtualenv `python3 -m venv .` or `virtualenv .` 
+1. Download chrome webdriver and put into virtualenv's `bin/` folder.
 2. `pip3 install -r requirements.txt`
 3. Make new QR code in start.nyu.edu > MFA settings > add new device
 4. copy + paste the QR code address into terminal: `python3 spammer/duo/duo.py https://api-blahblahblabh.duosecurity.com/frame/qr?value=blahblah-blahblah` this creates `secrets.json` in Duo directory.
