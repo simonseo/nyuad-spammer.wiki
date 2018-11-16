@@ -13,6 +13,7 @@
 
 ## For Facebook Chatbot server
 1. ??? Maybe install npm packages
+1. Install ngrok and optionally, sign up on their website to get unlimited hours
 
 ## For Facebook Chatbot Frontend
 1. Create a FB page
