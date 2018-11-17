@@ -1,7 +1,7 @@
 ## First things first
 1. Clone repo
 
-## For the DB server and Duo authenticator
+## For the DB server, Scrapper, Duo authenticator
 1. Go into the directory and setup virtualenv `python3 -m venv .` or `virtualenv .` 
 1. Download chrome webdriver and put into virtualenv's `bin/` folder.
 2. `pip3 install -r requirements.txt`
